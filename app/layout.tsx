@@ -1,6 +1,7 @@
 import React from "react";
 import type { Metadata, Viewport } from "next";
 import { Inter, Cormorant_Garamond } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 import { FloatingCTA } from "@/components/floating-cta";
@@ -135,6 +136,7 @@ export default function RootLayout({
           <FloatingCTA />
           <BackToTop />
         </SmoothScrollProvider>
+        <Analytics />
       </body>
     </html>
   );
